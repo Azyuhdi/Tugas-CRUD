@@ -333,7 +333,7 @@ void reset(){
         // TODO add your handling code here:
     }//GEN-LAST:event_cb_statusActionPerformed
 
-    private void btn_changeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_changeActionPerformed
+    private void btn_changeActionPerformed(java.awt.event.ActionEvent evt) {                                           
 
         if (t_username.getText().isBlank() || t_email.getText().isBlank() || t_fullname.getText().isBlank() || (cb_status.getSelectedItem() == null)) {
             JOptionPane.showMessageDialog(null, "Harap mengisi data secara keseluruhan");
@@ -357,7 +357,7 @@ void reset(){
 
         reset();
         load_table();
-    //GEN-LAST:event_buttonUbahActionPerformed
+                                              
 
     /**
      * @param args the command line arguments
@@ -368,7 +368,7 @@ void reset(){
 
 
         // TODO add your handling code here:
-    }//GEN-LAST:event_btn_changeActionPerformed
+    }                                          
 
     private void btn_addActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_addActionPerformed
     

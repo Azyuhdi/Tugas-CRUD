@@ -11,7 +11,7 @@ public class koneksi {
     public Connection configDB(){
         
             try {
-                String url  = "jdbc:mysql://localhost:3306/crudoop_202457201008";
+                String url  = "jdbc:mysql://localhost:3306/crudoop_008";
                 String user = "root";
                 String pass = "";
                 mysqlconfig = DriverManager.getConnection(url, user,pass);
